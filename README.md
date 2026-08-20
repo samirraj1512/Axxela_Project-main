@@ -143,18 +143,3 @@ this is a methodology demonstration, not a profitable live strategy.
 Full discussion, all charts, the complete strategy/structure leaderboards, and
 the feature-importance / factor-exposure analysis are in
 `reports/final_report.md`.
-
-## Resume bullet points
-
-- Built an end-to-end Brent futures curve relative-value research pipeline in
-  Python (pandas/numpy/scikit-learn) from real Trading Technologies hourly
-  market data, generating 70+ synthetic calendar spreads/flies/double-flies/
-  hedges with a leak-checked feature/label pipeline and a leg-exposure-aware,
-  dollar-PnL vectorized backtest engine.
-- Designed and implemented a cross-sectional walk-forward ML ranking strategy
-  (scikit-learn classifiers, time-respecting train/test splits) for the
-  futures curve, benchmarked against rule-based technical strategies and
-  random/momentum/z-score baselines on identical out-of-sample windows.
-- Implemented rolling-beta, no-lookahead pairs trading (beta-neutral residual
-  mean reversion) and curve PCA factor-exposure analysis to verify strategy
-  neutrality.
