@@ -1,0 +1,26 @@
+# Proprietary market data (TT subscription) — do not commit
+data/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Test / IDE cache
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.vscode/
+.idea/
+*.egg-info/
+
+# OS
+.DS_Store
+Thumbs.db

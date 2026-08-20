@@ -1,0 +1,74 @@
+structure_id,structure_type,display_name,legs,weights,num_legs,is_adjacent,gross_leg_exposure
+SPREAD_Aug26_Sep26,spread,Aug26 - Sep26,Aug26|Sep26,"{'Aug26': 1.0, 'Sep26': -1.0}",2,True,2.0
+SPREAD_Aug26_Oct26,spread,Aug26 - Oct26,Aug26|Oct26,"{'Aug26': 1.0, 'Oct26': -1.0}",2,False,2.0
+SPREAD_Aug26_Nov26,spread,Aug26 - Nov26,Aug26|Nov26,"{'Aug26': 1.0, 'Nov26': -1.0}",2,False,2.0
+SPREAD_Sep26_Oct26,spread,Sep26 - Oct26,Sep26|Oct26,"{'Sep26': 1.0, 'Oct26': -1.0}",2,True,2.0
+SPREAD_Sep26_Nov26,spread,Sep26 - Nov26,Sep26|Nov26,"{'Sep26': 1.0, 'Nov26': -1.0}",2,False,2.0
+SPREAD_Sep26_Dec26,spread,Sep26 - Dec26,Sep26|Dec26,"{'Sep26': 1.0, 'Dec26': -1.0}",2,False,2.0
+SPREAD_Oct26_Nov26,spread,Oct26 - Nov26,Oct26|Nov26,"{'Oct26': 1.0, 'Nov26': -1.0}",2,True,2.0
+SPREAD_Oct26_Dec26,spread,Oct26 - Dec26,Oct26|Dec26,"{'Oct26': 1.0, 'Dec26': -1.0}",2,False,2.0
+SPREAD_Oct26_Jan27,spread,Oct26 - Jan27,Oct26|Jan27,"{'Oct26': 1.0, 'Jan27': -1.0}",2,False,2.0
+SPREAD_Nov26_Dec26,spread,Nov26 - Dec26,Nov26|Dec26,"{'Nov26': 1.0, 'Dec26': -1.0}",2,True,2.0
+SPREAD_Nov26_Jan27,spread,Nov26 - Jan27,Nov26|Jan27,"{'Nov26': 1.0, 'Jan27': -1.0}",2,False,2.0
+SPREAD_Nov26_Feb27,spread,Nov26 - Feb27,Nov26|Feb27,"{'Nov26': 1.0, 'Feb27': -1.0}",2,False,2.0
+SPREAD_Dec26_Jan27,spread,Dec26 - Jan27,Dec26|Jan27,"{'Dec26': 1.0, 'Jan27': -1.0}",2,True,2.0
+SPREAD_Dec26_Feb27,spread,Dec26 - Feb27,Dec26|Feb27,"{'Dec26': 1.0, 'Feb27': -1.0}",2,False,2.0
+SPREAD_Dec26_Mar27,spread,Dec26 - Mar27,Dec26|Mar27,"{'Dec26': 1.0, 'Mar27': -1.0}",2,False,2.0
+SPREAD_Jan27_Feb27,spread,Jan27 - Feb27,Jan27|Feb27,"{'Jan27': 1.0, 'Feb27': -1.0}",2,True,2.0
+SPREAD_Jan27_Mar27,spread,Jan27 - Mar27,Jan27|Mar27,"{'Jan27': 1.0, 'Mar27': -1.0}",2,False,2.0
+SPREAD_Jan27_Apr27,spread,Jan27 - Apr27,Jan27|Apr27,"{'Jan27': 1.0, 'Apr27': -1.0}",2,False,2.0
+SPREAD_Feb27_Mar27,spread,Feb27 - Mar27,Feb27|Mar27,"{'Feb27': 1.0, 'Mar27': -1.0}",2,True,2.0
+SPREAD_Feb27_Apr27,spread,Feb27 - Apr27,Feb27|Apr27,"{'Feb27': 1.0, 'Apr27': -1.0}",2,False,2.0
+SPREAD_Feb27_May27,spread,Feb27 - May27,Feb27|May27,"{'Feb27': 1.0, 'May27': -1.0}",2,False,2.0
+SPREAD_Mar27_Apr27,spread,Mar27 - Apr27,Mar27|Apr27,"{'Mar27': 1.0, 'Apr27': -1.0}",2,True,2.0
+SPREAD_Mar27_May27,spread,Mar27 - May27,Mar27|May27,"{'Mar27': 1.0, 'May27': -1.0}",2,False,2.0
+SPREAD_Mar27_Jun27,spread,Mar27 - Jun27,Mar27|Jun27,"{'Mar27': 1.0, 'Jun27': -1.0}",2,False,2.0
+SPREAD_Apr27_May27,spread,Apr27 - May27,Apr27|May27,"{'Apr27': 1.0, 'May27': -1.0}",2,True,2.0
+SPREAD_Apr27_Jun27,spread,Apr27 - Jun27,Apr27|Jun27,"{'Apr27': 1.0, 'Jun27': -1.0}",2,False,2.0
+SPREAD_May27_Jun27,spread,May27 - Jun27,May27|Jun27,"{'May27': 1.0, 'Jun27': -1.0}",2,True,2.0
+FLY_Aug26_Sep26_Oct26,fly,Aug26 - 2*Sep26 + Oct26,Aug26|Sep26|Oct26,"{'Aug26': 1.0, 'Sep26': -2.0, 'Oct26': 1.0}",3,True,4.0
+FLY_Sep26_Oct26_Nov26,fly,Sep26 - 2*Oct26 + Nov26,Sep26|Oct26|Nov26,"{'Sep26': 1.0, 'Oct26': -2.0, 'Nov26': 1.0}",3,True,4.0
+FLY_Oct26_Nov26_Dec26,fly,Oct26 - 2*Nov26 + Dec26,Oct26|Nov26|Dec26,"{'Oct26': 1.0, 'Nov26': -2.0, 'Dec26': 1.0}",3,True,4.0
+FLY_Nov26_Dec26_Jan27,fly,Nov26 - 2*Dec26 + Jan27,Nov26|Dec26|Jan27,"{'Nov26': 1.0, 'Dec26': -2.0, 'Jan27': 1.0}",3,True,4.0
+FLY_Dec26_Jan27_Feb27,fly,Dec26 - 2*Jan27 + Feb27,Dec26|Jan27|Feb27,"{'Dec26': 1.0, 'Jan27': -2.0, 'Feb27': 1.0}",3,True,4.0
+FLY_Jan27_Feb27_Mar27,fly,Jan27 - 2*Feb27 + Mar27,Jan27|Feb27|Mar27,"{'Jan27': 1.0, 'Feb27': -2.0, 'Mar27': 1.0}",3,True,4.0
+FLY_Feb27_Mar27_Apr27,fly,Feb27 - 2*Mar27 + Apr27,Feb27|Mar27|Apr27,"{'Feb27': 1.0, 'Mar27': -2.0, 'Apr27': 1.0}",3,True,4.0
+FLY_Mar27_Apr27_May27,fly,Mar27 - 2*Apr27 + May27,Mar27|Apr27|May27,"{'Mar27': 1.0, 'Apr27': -2.0, 'May27': 1.0}",3,True,4.0
+FLY_Apr27_May27_Jun27,fly,Apr27 - 2*May27 + Jun27,Apr27|May27|Jun27,"{'Apr27': 1.0, 'May27': -2.0, 'Jun27': 1.0}",3,True,4.0
+FLY_Aug26_Oct26_Dec26,fly,Aug26 - 2*Oct26 + Dec26,Aug26|Oct26|Dec26,"{'Aug26': 1.0, 'Oct26': -2.0, 'Dec26': 1.0}",3,False,4.0
+FLY_Sep26_Nov26_Jan27,fly,Sep26 - 2*Nov26 + Jan27,Sep26|Nov26|Jan27,"{'Sep26': 1.0, 'Nov26': -2.0, 'Jan27': 1.0}",3,False,4.0
+FLY_Oct26_Dec26_Feb27,fly,Oct26 - 2*Dec26 + Feb27,Oct26|Dec26|Feb27,"{'Oct26': 1.0, 'Dec26': -2.0, 'Feb27': 1.0}",3,False,4.0
+FLY_Nov26_Jan27_Mar27,fly,Nov26 - 2*Jan27 + Mar27,Nov26|Jan27|Mar27,"{'Nov26': 1.0, 'Jan27': -2.0, 'Mar27': 1.0}",3,False,4.0
+FLY_Dec26_Feb27_Apr27,fly,Dec26 - 2*Feb27 + Apr27,Dec26|Feb27|Apr27,"{'Dec26': 1.0, 'Feb27': -2.0, 'Apr27': 1.0}",3,False,4.0
+FLY_Jan27_Mar27_May27,fly,Jan27 - 2*Mar27 + May27,Jan27|Mar27|May27,"{'Jan27': 1.0, 'Mar27': -2.0, 'May27': 1.0}",3,False,4.0
+FLY_Feb27_Apr27_Jun27,fly,Feb27 - 2*Apr27 + Jun27,Feb27|Apr27|Jun27,"{'Feb27': 1.0, 'Apr27': -2.0, 'Jun27': 1.0}",3,False,4.0
+DFLY_Aug26_Sep26_Oct26_Nov26,dfly,Aug26 - 3*Sep26 + 3*Oct26 - Nov26,Aug26|Sep26|Oct26|Nov26,"{'Aug26': 1.0, 'Sep26': -3.0, 'Oct26': 3.0, 'Nov26': -1.0}",4,True,8.0
+DFLY_Sep26_Oct26_Nov26_Dec26,dfly,Sep26 - 3*Oct26 + 3*Nov26 - Dec26,Sep26|Oct26|Nov26|Dec26,"{'Sep26': 1.0, 'Oct26': -3.0, 'Nov26': 3.0, 'Dec26': -1.0}",4,True,8.0
+DFLY_Oct26_Nov26_Dec26_Jan27,dfly,Oct26 - 3*Nov26 + 3*Dec26 - Jan27,Oct26|Nov26|Dec26|Jan27,"{'Oct26': 1.0, 'Nov26': -3.0, 'Dec26': 3.0, 'Jan27': -1.0}",4,True,8.0
+DFLY_Nov26_Dec26_Jan27_Feb27,dfly,Nov26 - 3*Dec26 + 3*Jan27 - Feb27,Nov26|Dec26|Jan27|Feb27,"{'Nov26': 1.0, 'Dec26': -3.0, 'Jan27': 3.0, 'Feb27': -1.0}",4,True,8.0
+DFLY_Dec26_Jan27_Feb27_Mar27,dfly,Dec26 - 3*Jan27 + 3*Feb27 - Mar27,Dec26|Jan27|Feb27|Mar27,"{'Dec26': 1.0, 'Jan27': -3.0, 'Feb27': 3.0, 'Mar27': -1.0}",4,True,8.0
+DFLY_Jan27_Feb27_Mar27_Apr27,dfly,Jan27 - 3*Feb27 + 3*Mar27 - Apr27,Jan27|Feb27|Mar27|Apr27,"{'Jan27': 1.0, 'Feb27': -3.0, 'Mar27': 3.0, 'Apr27': -1.0}",4,True,8.0
+DFLY_Feb27_Mar27_Apr27_May27,dfly,Feb27 - 3*Mar27 + 3*Apr27 - May27,Feb27|Mar27|Apr27|May27,"{'Feb27': 1.0, 'Mar27': -3.0, 'Apr27': 3.0, 'May27': -1.0}",4,True,8.0
+DFLY_Mar27_Apr27_May27_Jun27,dfly,Mar27 - 3*Apr27 + 3*May27 - Jun27,Mar27|Apr27|May27|Jun27,"{'Mar27': 1.0, 'Apr27': -3.0, 'May27': 3.0, 'Jun27': -1.0}",4,True,8.0
+DFLY_Aug26_Oct26_Dec26_Feb27,dfly,Aug26 - 3*Oct26 + 3*Dec26 - Feb27,Aug26|Oct26|Dec26|Feb27,"{'Aug26': 1.0, 'Oct26': -3.0, 'Dec26': 3.0, 'Feb27': -1.0}",4,False,8.0
+DFLY_Sep26_Nov26_Jan27_Mar27,dfly,Sep26 - 3*Nov26 + 3*Jan27 - Mar27,Sep26|Nov26|Jan27|Mar27,"{'Sep26': 1.0, 'Nov26': -3.0, 'Jan27': 3.0, 'Mar27': -1.0}",4,False,8.0
+DFLY_Oct26_Dec26_Feb27_Apr27,dfly,Oct26 - 3*Dec26 + 3*Feb27 - Apr27,Oct26|Dec26|Feb27|Apr27,"{'Oct26': 1.0, 'Dec26': -3.0, 'Feb27': 3.0, 'Apr27': -1.0}",4,False,8.0
+DFLY_Nov26_Jan27_Mar27_May27,dfly,Nov26 - 3*Jan27 + 3*Mar27 - May27,Nov26|Jan27|Mar27|May27,"{'Nov26': 1.0, 'Jan27': -3.0, 'Mar27': 3.0, 'May27': -1.0}",4,False,8.0
+DFLY_Dec26_Feb27_Apr27_Jun27,dfly,Dec26 - 3*Feb27 + 3*Apr27 - Jun27,Dec26|Feb27|Apr27|Jun27,"{'Dec26': 1.0, 'Feb27': -3.0, 'Apr27': 3.0, 'Jun27': -1.0}",4,False,8.0
+HEDGE_SPREAD_Aug26_Sep26_2x_SPREAD_Sep26_Oct26,hedge,(Aug26 - Sep26) - 2*(Sep26 - Oct26),Aug26|Sep26|Oct26,"{'Aug26': 1.0, 'Sep26': -3.0, 'Oct26': 2.0}",3,True,6.0
+HEDGE_SPREAD_Sep26_Oct26_2x_SPREAD_Oct26_Nov26,hedge,(Sep26 - Oct26) - 2*(Oct26 - Nov26),Sep26|Oct26|Nov26,"{'Sep26': 1.0, 'Oct26': -3.0, 'Nov26': 2.0}",3,True,6.0
+HEDGE_SPREAD_Oct26_Nov26_2x_SPREAD_Nov26_Dec26,hedge,(Oct26 - Nov26) - 2*(Nov26 - Dec26),Oct26|Nov26|Dec26,"{'Oct26': 1.0, 'Nov26': -3.0, 'Dec26': 2.0}",3,True,6.0
+HEDGE_SPREAD_Nov26_Dec26_2x_SPREAD_Dec26_Jan27,hedge,(Nov26 - Dec26) - 2*(Dec26 - Jan27),Nov26|Dec26|Jan27,"{'Nov26': 1.0, 'Dec26': -3.0, 'Jan27': 2.0}",3,True,6.0
+HEDGE_SPREAD_Dec26_Jan27_2x_SPREAD_Jan27_Feb27,hedge,(Dec26 - Jan27) - 2*(Jan27 - Feb27),Dec26|Jan27|Feb27,"{'Dec26': 1.0, 'Jan27': -3.0, 'Feb27': 2.0}",3,True,6.0
+HEDGE_SPREAD_Jan27_Feb27_2x_SPREAD_Feb27_Mar27,hedge,(Jan27 - Feb27) - 2*(Feb27 - Mar27),Jan27|Feb27|Mar27,"{'Jan27': 1.0, 'Feb27': -3.0, 'Mar27': 2.0}",3,True,6.0
+HEDGE_SPREAD_Feb27_Mar27_2x_SPREAD_Mar27_Apr27,hedge,(Feb27 - Mar27) - 2*(Mar27 - Apr27),Feb27|Mar27|Apr27,"{'Feb27': 1.0, 'Mar27': -3.0, 'Apr27': 2.0}",3,True,6.0
+HEDGE_SPREAD_Mar27_Apr27_2x_SPREAD_Apr27_May27,hedge,(Mar27 - Apr27) - 2*(Apr27 - May27),Mar27|Apr27|May27,"{'Mar27': 1.0, 'Apr27': -3.0, 'May27': 2.0}",3,True,6.0
+HEDGE_SPREAD_Apr27_May27_2x_SPREAD_May27_Jun27,hedge,(Apr27 - May27) - 2*(May27 - Jun27),Apr27|May27|Jun27,"{'Apr27': 1.0, 'May27': -3.0, 'Jun27': 2.0}",3,True,6.0
+HEDGE_FLY_Aug26_Sep26_Oct26_2x_FLY_Sep26_Oct26_Nov26,hedge,(Aug26 - 2*Sep26 + Oct26) - 2*(Sep26 - 2*Oct26 + Nov26),Aug26|Sep26|Oct26|Nov26,"{'Aug26': 1.0, 'Sep26': -4.0, 'Oct26': 5.0, 'Nov26': -2.0}",4,True,12.0
+HEDGE_FLY_Sep26_Oct26_Nov26_2x_FLY_Oct26_Nov26_Dec26,hedge,(Sep26 - 2*Oct26 + Nov26) - 2*(Oct26 - 2*Nov26 + Dec26),Sep26|Oct26|Nov26|Dec26,"{'Sep26': 1.0, 'Oct26': -4.0, 'Nov26': 5.0, 'Dec26': -2.0}",4,True,12.0
+HEDGE_FLY_Oct26_Nov26_Dec26_2x_FLY_Nov26_Dec26_Jan27,hedge,(Oct26 - 2*Nov26 + Dec26) - 2*(Nov26 - 2*Dec26 + Jan27),Oct26|Nov26|Dec26|Jan27,"{'Oct26': 1.0, 'Nov26': -4.0, 'Dec26': 5.0, 'Jan27': -2.0}",4,True,12.0
+HEDGE_FLY_Nov26_Dec26_Jan27_2x_FLY_Dec26_Jan27_Feb27,hedge,(Nov26 - 2*Dec26 + Jan27) - 2*(Dec26 - 2*Jan27 + Feb27),Nov26|Dec26|Jan27|Feb27,"{'Nov26': 1.0, 'Dec26': -4.0, 'Jan27': 5.0, 'Feb27': -2.0}",4,True,12.0
+HEDGE_FLY_Dec26_Jan27_Feb27_2x_FLY_Jan27_Feb27_Mar27,hedge,(Dec26 - 2*Jan27 + Feb27) - 2*(Jan27 - 2*Feb27 + Mar27),Dec26|Jan27|Feb27|Mar27,"{'Dec26': 1.0, 'Jan27': -4.0, 'Feb27': 5.0, 'Mar27': -2.0}",4,True,12.0
+HEDGE_FLY_Jan27_Feb27_Mar27_2x_FLY_Feb27_Mar27_Apr27,hedge,(Jan27 - 2*Feb27 + Mar27) - 2*(Feb27 - 2*Mar27 + Apr27),Jan27|Feb27|Mar27|Apr27,"{'Jan27': 1.0, 'Feb27': -4.0, 'Mar27': 5.0, 'Apr27': -2.0}",4,True,12.0
+HEDGE_FLY_Feb27_Mar27_Apr27_2x_FLY_Mar27_Apr27_May27,hedge,(Feb27 - 2*Mar27 + Apr27) - 2*(Mar27 - 2*Apr27 + May27),Feb27|Mar27|Apr27|May27,"{'Feb27': 1.0, 'Mar27': -4.0, 'Apr27': 5.0, 'May27': -2.0}",4,True,12.0
+HEDGE_FLY_Mar27_Apr27_May27_2x_FLY_Apr27_May27_Jun27,hedge,(Mar27 - 2*Apr27 + May27) - 2*(Apr27 - 2*May27 + Jun27),Mar27|Apr27|May27|Jun27,"{'Mar27': 1.0, 'Apr27': -4.0, 'May27': 5.0, 'Jun27': -2.0}",4,True,12.0
